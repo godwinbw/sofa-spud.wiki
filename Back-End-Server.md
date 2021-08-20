@@ -38,7 +38,7 @@ You can test the graphQL interface on your local machine by going to [https://st
 
 
 Queries:
-  - **user** : this returns the currently logged in user
+  - **user** : this returns the currently logged in user (and will also include all their watch list titles)
 
 Mutations:
 
